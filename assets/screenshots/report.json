@@ -60,9 +60,24 @@
       "file": "queue.png"
     },
     {
-      "screen": "login",
+      "screen": "login-methods",
+      "theme": "dark",
+      "file": "login-methods.png"
+    },
+    {
+      "screen": "login-phone",
+      "theme": "dark",
+      "file": "login-phone.png"
+    },
+    {
+      "screen": "login-qr",
       "theme": "dark",
       "file": "login-qr.png"
+    },
+    {
+      "screen": "login-code",
+      "theme": "dark",
+      "file": "login-code.png"
     }
   ]
 }

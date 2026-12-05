@@ -9,10 +9,12 @@
 | electron | 44.4.5 | MIT | [LICENSE](licenses/electron-LICENSE) |
 | axios | 1.20.0 | MIT | [LICENSE](licenses/axios-LICENSE) |
 | axios-cookiejar-support | 6.0.5 | MIT | [LICENSE](licenses/axios-cookiejar-support-LICENSE) |
+| diff | 9.0.0 | BSD-3-Clause | [LICENSE](licenses/diff-LICENSE) |
 | ffmpeg-static | 5.3.0 | GPL-3.0-or-later | [LICENSE](licenses/ffmpeg-static-LICENSE) |
 | hls.js | 1.7.3 | Apache-2.0 | [LICENSE](licenses/hls.js-LICENSE) |
 | koffi | 3.3.2 | MIT | [LICENSE.txt](licenses/koffi-LICENSE.txt) |
 | lottie-web | 5.13.0 | MIT | [LICENSE.md](licenses/lottie-web-LICENSE.md) |
+| markdown-it | 15.0.3 | MIT | [LICENSE](licenses/markdown-it-LICENSE) |
 | music-metadata | 12.3.3 | MIT | [LICENSE.txt](licenses/music-metadata-LICENSE.txt) |
 | qrcode | 1.5.4 | MIT | [license](licenses/qrcode-license) |
 | qs | 6.16.0 | BSD-3-Clause | [LICENSE.md](licenses/qs-LICENSE.md) |
