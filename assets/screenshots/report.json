@@ -78,6 +78,21 @@
       "screen": "login-code",
       "theme": "dark",
       "file": "login-code.png"
+    },
+    {
+      "screen": "settings-theme-studio",
+      "theme": "dark",
+      "file": "theme-studio.png"
+    },
+    {
+      "screen": "vkvideo",
+      "theme": "dark",
+      "file": "vkvideo.png"
+    },
+    {
+      "screen": "full-lyrics-lrclib",
+      "theme": "dark",
+      "file": "lyrics-lrclib.png"
     }
   ]
 }

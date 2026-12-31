@@ -9,6 +9,7 @@
 | electron | 44.4.5 | MIT | [LICENSE](licenses/electron-LICENSE) |
 | axios | 1.20.0 | MIT | [LICENSE](licenses/axios-LICENSE) |
 | axios-cookiejar-support | 6.0.5 | MIT | [LICENSE](licenses/axios-cookiejar-support-LICENSE) |
+| bonjour-service | 1.4.4 | MIT | [LICENSE](licenses/bonjour-service-LICENSE) |
 | diff | 9.0.0 | BSD-3-Clause | [LICENSE](licenses/diff-LICENSE) |
 | ffmpeg-static | 5.3.0 | GPL-3.0-or-later | [LICENSE](licenses/ffmpeg-static-LICENSE) |
 | hls.js | 1.7.3 | Apache-2.0 | [LICENSE](licenses/hls.js-LICENSE) |
